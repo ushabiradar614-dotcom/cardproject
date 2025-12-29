@@ -1,0 +1,75 @@
+
+    <h1 class="bg-primary p-4 text-white text-center">
+    {{ title }}
+</h1>
+
+
+
+<div class="container">
+<div class="row">
+<div *ngFor="let post of postsArr"
+class="col-md-4 mb-4 mb-4">
+    <mat-card class="mat-elevation-z2 postCard h-100">
+        <mat-card-title>
+            <h2 class="mb-0">
+                {{post.title}}
+            </h2>
+        </mat-card-title>
+         <mat-divider></mat-divider>
+        <mat-card-content class="pt-3">
+         {{post.body}}
+        </mat-card-content>
+        <mat-divider></mat-divider>
+<mat-card-actions class="d-flex justify-content-between">
+        <button mat-raised-button color="primary">Edit</button>
+        <button mat-raised-button color="warn">Remove</button>
+</mat-card-actions>
+    </mat-card>
+</div>
+
+     <div class="col-md-4 mb-4" 
+     *ngFor="let post of postsArr">
+        <div class=" postCard card h-100">
+            <div class="card-header">
+                <h2 class="mb-0" 
+                 data-toggle="tooltip" data-placement="top"
+                [title]="post.title">
+                    {{post.title}}
+                </h2>
+            </div>
+            <div class="card-body"> 
+                <p class="mb-0">
+                    {{post.body}}
+                </p>
+            </div>
+                <div class="card-footer d-flex justify-content-between">
+                <button mat-raised-button color="primary">Edit</button>
+                <button mat-raised-button color="warn">Remove</button>
+             </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container">
+<div class="row">
+<div *ngFor="let post of postsArr"
+class="col-md-4 mb-4 mb-4">
+    <mat-card class="mat-elevation-z2 postCard h-100">
+        <mat-card-title>
+            <h2 class="mb-0">
+                {{post.title}}
+            </h2>
+        </mat-card-title>
+         <mat-divider></mat-divider>
+        <mat-card-content class="pt-3">
+         {{post.body}}
+        </mat-card-content>
+        <mat-divider></mat-divider>
+<mat-card-actions class="d-flex justify-content-between">
+        <button mat-raised-button color="primary">Edit</button>
+        <button mat-raised-button color="warn">Remove</button>
+</mat-card-actions>
+    </mat-card>
+</div>
+<!-- shiba2.jpg -->
